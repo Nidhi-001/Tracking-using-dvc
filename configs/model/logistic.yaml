@@ -1,0 +1,4 @@
+model:
+  name: "LogisticRegression"
+  solver: "lbfgs"
+  max_iter: 500

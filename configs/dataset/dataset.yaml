@@ -1,0 +1,3 @@
+dataset:
+  path: "data/preprocess/preprocess.csv"
+  target_column: "Survived"

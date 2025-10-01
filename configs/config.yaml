@@ -1,0 +1,10 @@
+defaults:
+  - _self_
+  - dataset: dataset
+  - training: training
+  - model: logistic   # default model
+
+mlflow:
+  experiment_name: "Titanic_Experiment"
+
+
